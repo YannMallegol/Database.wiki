@@ -15,6 +15,14 @@ http://eviewbox.sourceforge.net/JFR98/
 -Size
 -Weight
 
+## Study
+-id
+-uid
+-date
+-Study time
+-Study date
+-Study description
+
 ## Machine:
  
 -id
@@ -51,9 +59,6 @@ http://eviewbox.sourceforge.net/JFR98/
 
 ## extra data:
 
--Study time
--Study date
--Study description
 -Position reference
 -Slice location
 -Slice Thickness
