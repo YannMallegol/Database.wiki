@@ -54,6 +54,8 @@ http://eviewbox.sourceforge.net/JFR98/
 -Study time
 -Study date
 -Study description
+-Position reference
+-Slice location
 -Slice Thickness
 -Repetition time
 -Echo time
