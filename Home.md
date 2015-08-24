@@ -31,7 +31,6 @@ http://eviewbox.sourceforge.net/JFR98/
 
 ## Review:
 
--study id
 -id
 -anatomy
 -quality
