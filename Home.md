@@ -74,5 +74,5 @@ http://eviewbox.sourceforge.net/JFR98/
 Same function that the next version of CHRIS's database. (https://github.com/FNNDSC/chrisreloaded/wiki/Database)
 
 
-
+https://github.com/makinacorpus/makina-slides/blob/master/django/1-initiation-django.md
 
