@@ -24,6 +24,14 @@ or
 login: NicolasR
 password: NicolasR
 
+If you want to create an other super user you can do this by the shell or by the admin interface:
+
+ By the shell:
+-> manage.py createsuperuser
+
+By the admin interface: go to /admin/auth/user/ and use the "Add user" button.
+
+
 
 # You can see all Series, Studies and patients contained in the database by the shell or by the admin interface
  
