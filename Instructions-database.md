@@ -6,6 +6,8 @@ If you want to test the project:
 
 - download the python_test/ repository https://github.com/YannMallegol/Database/tree/master/python_test
 
+
+
 After this you have to execute these commands in the shell:
 
 -> manage.py makemigrations  ( In order to be sure that all classes contained in the models are considered)
