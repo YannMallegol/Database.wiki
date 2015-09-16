@@ -1,4 +1,4 @@
-### Information about the database ###
+### **Information about the database** ###
 
 Instructions for testing the Django project: ( the project uses Django 1.8 and Python3)
 
