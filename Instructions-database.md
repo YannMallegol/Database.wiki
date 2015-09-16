@@ -8,7 +8,7 @@ Instructions for testing the Django project: ( the project uses Django 1.8 and P
 
 
 
-# After this you have to execute these commands in the shell:
+# After this you have to execute these commands in the shell in order to create the database:
 
 -> manage.py makemigrations  ( In order to be sure that all classes contained in the models are considered)
 
