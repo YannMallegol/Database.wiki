@@ -25,19 +25,19 @@ login: NicolasR
 password: NicolasR
 
 
-## You can see all Series, Studies and patients contained in the database by the shell or by the admin interface.
+# You can see all Series, Studies and patients contained in the database by the shell or by the admin interface
  
-# If you want to use the shell : 
+ If you want to use the shell : 
 
 -> manage.py shell
 
-# Now you have to import classes:
+ Now you have to import classes:
 
 In [1]: from polls.models import Patient, Study, Series, MR_Params, US_Params, CT_Params, Review
 
 After this you can try to make queries in order to look the content of the database
 
-# Examples of queries :
+ Examples of queries :
 
  Try to recover a PatientID whith a PatientName : 
 -> Patient.objects.filter(PatientName='the name of the patient that you want')
