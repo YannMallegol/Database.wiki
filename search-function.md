@@ -6,7 +6,6 @@ from django.db.models import Q
 from polls.models import Patient, Study, Series, MR_Params, US_Params, CT_Params, Review
 
 
-
 search_fields=(Patient,Study, Series)
 print('make a query:')
 query_string=input()
@@ -36,4 +35,3 @@ def get_query(query_string, search_fields):
         else:
             query = query & or_query
     return query
-`
